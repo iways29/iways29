@@ -250,7 +250,7 @@ function headerCard(theme, photoRows) {
           : theme.empty;
         const resolveAt = 1.25 + (li * 5 + cx) * 0.05;
         const anim = STATIC ? '' :
-          `<animate attributeName="fill" values="${start};${start};${end};${end};${start}" ` +
+          `<animate attributeName="fill" values="${start};${start};${end};${end};${start};${start}" ` +
           `keyTimes="${phase(resolveAt, 0.35, cycle, clear)}" dur="${cycle}s" repeatCount="indefinite"/>`;
         nameSvg += `<rect x="${x}" y="${y}" width="${nc}" height="${nc}" rx="2.5" fill="${STATIC ? end : start}">${anim}</rect>`;
       });
