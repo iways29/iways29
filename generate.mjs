@@ -56,7 +56,7 @@ const ABOUT_COMMITS = [
 const STACK = ['Python', 'TypeScript', 'JavaScript', 'MCP', 'Claude Code', 'GitHub Actions'];
 
 const PROJECTS = [
-  { name: 'pantheon', desc: 'Shared brain for your AIs, via MCP', url: 'https://github.com/iways29/pantheon' },
+  { name: 'theunrealbrain', desc: 'Shared brain for your AIs, via MCP', url: 'https://github.com/iways29/theunrealbrain' },
   { name: 'THEUNREALLAB', desc: 'AI venture studio', url: 'https://github.com/iways29/THEUNREALLAB' },
   { name: 'MUMBAAI', desc: 'Branching AI canvas', url: 'https://github.com/iways29/MUMBAAI' },
   { name: 'ASHVAA', desc: 'Open-source codebase intelligence', url: 'https://github.com/iways29/ASHVAA' },
